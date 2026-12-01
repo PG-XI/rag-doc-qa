@@ -2,7 +2,7 @@
 
 一个完整可部署的中文 RAG 文档问答系统：上传 PDF / Markdown / TXT，系统自动解析、切块、向量化并建立索引，基于检索到的资料回答提问，并给出**文件名 + 页码 + 原文片段**的引用溯源；资料不足时直接拒答。
 
-- 在线体验：[待部署后补充]
+- 在线体验：https://rag-doc-app-hrdckf8rdwyqsqmqwqxwal.streamlit.app/
 - 技术栈：Python · Streamlit · DeepSeek · 硅基流动 BGE-M3 · numpy
 
 ## 功能特性
