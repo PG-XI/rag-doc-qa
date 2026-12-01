@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "question": "处理个人信息应当遵循哪些基本原则？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["合法", "正当", "必要"],
+    "answerable": true,
+    "note": "第 5 条"
+  },
+  {
+    "id": 2,
+    "question": "敏感个人信息包括哪些类型？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["生物识别", "医疗健康", "金融账户"],
+    "answerable": true,
+    "note": "第 28 条"
+  },
+  {
+    "id": 3,
+    "question": "处理敏感个人信息需要取得个人的什么同意？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["单独同意"],
+    "answerable": true,
+    "note": "第 29 条"
+  },
+  {
+    "id": 4,
+    "question": "利用个人信息进行自动化决策，应当保证什么？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["自动化决策", "公平", "透明"],
+    "answerable": true,
+    "note": "第 24 条"
+  },
+  {
+    "id": 5,
+    "question": "向境外提供个人信息需要满足哪些条件？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["安全评估", "认证", "标准合同"],
+    "answerable": true,
+    "note": "第 38 条"
+  },
+  {
+    "id": 6,
+    "question": "发生个人信息泄露时，个人信息处理者应当怎么做？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["补救措施", "通知"],
+    "answerable": true,
+    "note": "第 57 条"
+  },
+  {
+    "id": 7,
+    "question": "在哪些情形下个人可以要求删除个人信息？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["删除"],
+    "answerable": true,
+    "note": "第 47 条"
+  },
+  {
+    "id": 8,
+    "question": "个人信息保护法从什么时候开始施行？",
+    "doc": "个人信息保护法.pdf",
+    "keywords": ["2021年11月1日"],
+    "answerable": true,
+    "note": "第 74 条"
+  },
+  {
+    "id": 9,
+    "question": "青禾笔记高级版的订阅价格是多少？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["19 元/月", "198 元/年"],
+    "answerable": true,
+    "note": "第 8 节"
+  },
+  {
+    "id": 10,
+    "question": "免费版的总存储空间和单个附件上限是多少？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["2 GB", "50 MB"],
+    "answerable": true,
+    "note": "第 5 节表格"
+  },
+  {
+    "id": 11,
+    "question": "免费版和高级版的协作空间最多可以有多少名成员？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["3 名成员", "20 名成员"],
+    "answerable": true,
+    "note": "第 6 节"
+  },
+  {
+    "id": 12,
+    "question": "不同版本的历史版本分别保留多长时间？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["30 天", "180 天", "365 天"],
+    "answerable": true,
+    "note": "第 3 节"
+  },
+  {
+    "id": 13,
+    "question": "青禾笔记的退款政策是什么？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["7 天", "3 次"],
+    "answerable": true,
+    "note": "第 8 节"
+  },
+  {
+    "id": 14,
+    "question": "同一账号最多可以同时登录几台设备？多人编辑冲突时如何处理？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["5 台", "冲突副本"],
+    "answerable": true,
+    "note": "第 2、6 节（跨块综合）"
+  },
+  {
+    "id": 15,
+    "question": "在线客服的工作时间和紧急问题响应时间是多少？",
+    "doc": "青禾笔记用户手册.md",
+    "keywords": ["9:00 至 21:00", "2 小时"],
+    "answerable": true,
+    "note": "第 10 节"
+  },
+  {
+    "id": 16,
+    "question": "青禾笔记是否提供 Linux 客户端？",
+    "doc": "",
+    "keywords": [],
+    "answerable": false,
+    "note": "手册未提及 Linux 客户端"
+  },
+  {
+    "id": 17,
+    "question": "个人信息保护法对人工智能大模型训练有哪些专门规定？",
+    "doc": "",
+    "keywords": [],
+    "answerable": false,
+    "note": "法律中没有该条款"
+  },
+  {
+    "id": 18,
+    "question": "青禾笔记在重庆的线下门店地址在哪里？",
+    "doc": "",
+    "keywords": [],
+    "answerable": false,
+    "note": "文档中没有线下门店信息"
+  },
+  {
+    "id": 19,
+    "question": "公司的差旅报销标准是多少？",
+    "doc": "",
+    "keywords": [],
+    "answerable": false,
+    "note": "两份文档均未涉及"
+  },
+  {
+    "id": 20,
+    "question": "青禾笔记的服务器部署在哪个国家？",
+    "doc": "",
+    "keywords": [],
+    "answerable": false,
+    "note": "手册未说明服务器所在地"
+  }
+]

@@ -1,0 +1,9 @@
+# 密钥与本地环境，绝不入库
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+
+# 上传的临时文件
+data/uploads/
